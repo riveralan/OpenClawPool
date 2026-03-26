@@ -1,0 +1,29 @@
+{
+  "image-message-spec": {
+    "loadTiming": "instance",
+    "placeholders": [
+      { "key": "BASE_URL", "label": "管理后台地址", "required": true, "default": "qxclaw-test.qx.com:3001" },
+      { "key": "RANDOM_CODE", "label": "实例随机码", "required": true, "default": "", "valueFrom": "$.instance.random_code" }
+    ]
+  },
+  "path-to-url": {
+    "loadTiming": "select",
+    "placeholders": [
+      { "key": "BASE_URL", "label": "管理后台地址", "required": true, "default": "qxclaw-test.qx.com:3001" },
+      { "key": "RANDOM_CODE", "label": "实例随机码", "required": true, "default": "", "valueFrom": "$.instance.random_code" }
+    ]
+  },
+  "file-storage-link": {
+    "loadTiming": "select",
+    "placeholders": [
+      { "key": "BASE_URL", "label": "管理后台地址", "required": true, "default": "http://qxclaw-test.qx.com" },
+      { "key": "RANDOM_CODE", "label": "实例随机码", "required": true, "default": "", "valueFrom": "$.instance.random_code" }
+    ]
+  },
+  "create-openclaw-instance": {
+    "loadTiming": "select",
+    "placeholders": [
+      { "key": "BASE_URL", "label": "管理后台地址", "required": true, "default": "http://qxclaw-test.qx.com:3001" }
+    ]
+  }
+}
